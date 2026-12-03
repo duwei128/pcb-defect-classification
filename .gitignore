@@ -1,0 +1,14 @@
+# Python 虛擬環境與快取
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter 暫存檔
+.ipynb_checkpoints/
+
+# 原始資料與模型權重
+data/
+DeepPCB-master/
+*.pt
+*.pth
+
